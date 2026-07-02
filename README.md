@@ -98,11 +98,11 @@ ecommerce-app/
 
 ### Live Demo
 
-[Add Frontend URL Here]
+https://ecommerce-app-seven-ashen.vercel.app
 
 ### Backend API
 
-[Add Backend URL Here]
+https://ecommerce-app-paju.onrender.com
 
 ## Future Enhancements
 
